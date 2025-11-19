@@ -1,0 +1,496 @@
+[
+  {
+    "id": 1,
+    "image": "https://i.pinimg.com/1200x/3c/31/9d/3c319df1f611847a05326fb34cd6c9d3.jpg",
+    "type": "Apartment",
+    "description": "Spacious apartment in city center.",
+    "street": "123 Main St",
+    "beds": 3,
+    "baths": 2,
+    "garage": 1,
+    "swimmingPool": 1,
+    "owner": "John Doe",
+    "rent": 1200,
+    "city": "New York",
+    "featurePhotos": {
+      "bedroom": "https://www.luxurychicagoapartments.com/wp-content/uploads/2023/03/Seven-10-West-2-Bedroom-06.jpg",
+      "bathroom": "https://www.sdflats.com/wp-content/uploads/2022/08/small-apartment-bathroom.jpg",
+      "garage": "https://providenceofnorthlake.com/assets/images/cache/single-13-94f2f8f6b633796f61e339b3d7082ebd.jpg",
+      "pool": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/167439802.jpg?k=ab655400492fb279aa2b53959b27ad28951e10786018f1459c801aca431ac443&o="
+    }
+  },
+  {
+    "id": 2,
+    "image": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/295090917.jpg?k=d17621b71b0eaa0c7a37d8d8d02d33896cef75145f61e7d96d296d88375a7d39&o=",
+    "type": "Villa",
+    "description": "Luxury villa with private pool.",
+    "street": "456 Ocean Drive",
+    "beds": 5,
+    "baths": 4,
+    "garage": 2,
+    "swimmingPool": 1,
+    "owner": "Jane Smith",
+    "rent": 4500,
+    "city": "Los Angeles",
+    "featurePhotos": {
+      "bedroom": "https://www.decorilla.com/online-decorating/wp-content/uploads/2022/09/Miami-decor-style-in-a-glam-bedroom-by-Decorilla-designer-Renata-P-1024x683.jpg",
+      "bathroom": "https://magiagranite.com/uploads/6a1daa78-3ec8-4408-94d6-dd6d1de13b07.jpg",
+      "garage": "https://www.stottobuild.co.uk/wp-content/uploads/2023/02/WhatsApp-Image-2023-02-09-at-16.46.19.jpeg",
+      "pool": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/568380852.jpg?k=e9eb973ff8119b4f96f0056f12f8b80860a0167ccdf691cb158e9b5b21312bb7&o="
+    }
+  },
+  {
+    "id": 3,
+    "image": "https://www.thehousedesigners.com/images/plans/01/AMD/bulk/6740/21166a-front-rendering_m.webp",
+    "type": "Townhouse",
+    "description": "Modern townhouse near downtown.",
+    "street": "789 Elm St",
+    "beds": 4,
+    "baths": 3,
+    "garage": 1,
+    "swimmingPool": 1,
+    "owner": "Mike Johnson",
+    "rent": 2200,
+    "city": "Chicago",
+    "featurePhotos": {
+      "bedroom": "https://www.decorilla.com/online-decorating/wp-content/uploads/2022/09/Modern-country-decor-in-farmhouse-interiors-bedroom-by-Sharene-M.jpg",
+      "bathroom": "https://www.freestandingbath.co.uk/wp-content/uploads/2025/02/luxury-bathroom-featured.jpg",
+      "garage": "https://alansfactoryoutlet.com/wp-content/uploads/2022/05/30x30-Vertical-Metal-Garage-2.jpg",
+      "pool": "https://www.visitmysmokies.com/media/6854ef3b4eb6b2e2ff9ed638/large.webp"
+    }
+  },
+  {
+    "id": 4,
+    "image": "https://thermohouse.ie/wp-content/uploads/2019/04/hero-image.jpg",
+    "type": "House",
+    "description": "Cozy family house with backyard.",
+    "street": "321 Maple Ave",
+    "beds": 3,
+    "baths": 2,
+    "garage": 2,
+    "swimmingPool": 1,
+    "owner": "Emily Davis",
+    "rent": 1800,
+    "city": "Houston",
+    "featurePhotos": {
+      "bedroom": "https://www.decorilla.com/online-decorating/wp-content/uploads/2025/02/A-serene-sophisticated-take-on-Miami-decor-style-by-Decorilla-1024x768.jpeg",
+      "bathroom": "https://metrobathandtile.com/wp-content/uploads/luxury-bathroom-remodel.jpg",
+      "garage": "https://www.eversafebuildings.com/wp-content/uploads/2020/08/2-car-3-1024x762.jpg",
+      "pool": "https://www.slow-provence.com/uploads/thumbnails/image/house-in-bedoin-with-private-pool-jacuzzi_jpg_2000x0.webp"
+    }
+  },
+  {
+    "id": 5,
+    "image": "https://d34mfkth6cubud.cloudfront.net/wp-content/uploads/2022/12/26065935/living-in-apartments-Cover-20221226.jpg",
+    "type": "Apartment",
+    "description": "Modern apartment with city view.",
+    "street": "654 Pine St",
+    "beds": 2,
+    "baths": 1,
+    "garage": 1,
+    "swimmingPool": 1,
+    "owner": "David Brown",
+    "rent": 1400,
+    "city": "San Francisco",
+    "featurePhotos": {
+      "bedroom": "https://www.decorilla.com/online-decorating/wp-content/uploads/2022/09/Miami-decorating-style-in-a-bedroom-by-Decorilla-designer-Michelle-B-1024x683.jpg",
+      "bathroom": "https://s3.ap-south-1.amazonaws.com/images.woodenstreet.de/image/data/blog-images/09-oct-2024/4.jpg",
+      "garage": "https://www.americanmetalbuildings.com/wp-content/uploads/2023/09/30x30-two-car-garage-building.webp",
+      "pool": "https://www.rent.com/blog/wp-content/uploads/2023/02/NVL-broadstone-hero.jpg"
+    }
+  },
+  {
+    "id": 6,
+    "image": "https://www.myluxoria.com/storage/app/uploads/public/630/77d/1e4/63077d1e4e7a2970728706.jpg",
+    "type": "Villa",
+    "description": "Private villa with garden and pool.",
+    "street": "987 Ocean Blvd",
+    "beds": 6,
+    "baths": 5,
+    "garage": 3,
+    "swimmingPool": 1,
+    "owner": "Sarah Wilson",
+    "rent": 5000,
+    "city": "Miami",
+    "featurePhotos": {
+      "bedroom": "https://www.decorilla.com/online-decorating/wp-content/uploads/2024/11/Glamorous-moody-mid-century-modern-bedroom-inspiration-by-DECORILLA-1-1024x683.jpg",
+      "bathroom": "https://i.pinimg.com/236x/44/db/10/44db103c4906f525ce4d2cd4634b28ea.jpg",
+      "garage": "https://yourbuildingteam.com/wp-content/uploads/2024/05/Ontario-Steel-Garage-Kits-in-Black-Metal.png",
+      "pool": "https://www.wop.no/wp-content/uploads/2025/06/wop-aguilas-levansur-home-vi-villaer-basseng-privat-villa-1600x1266.jpg?v=1749025586"
+    }
+  },
+  {
+    "id": 7,
+    "image": "https://www.bhg.com/thmb/H9VV9JNnKl-H1faFXnPlQfNprYw=/1799x0/filters:no_upscale():strip_icc()/white-modern-house-curved-patio-archway-c0a4a3b3-aa51b24d14d0464ea15d36e05aa85ac9.jpg",
+    "type": "House",
+    "description": "Traditional house in quiet neighborhood.",
+    "street": "111 Cedar St",
+    "beds": 3,
+    "baths": 2,
+    "garage": 1,
+    "swimmingPool": 1,
+    "owner": "Robert Miller",
+    "rent": 1600,
+    "city": "Phoenix",
+    "featurePhotos": {
+      "bedroom": "https://www.decorilla.com/online-decorating/wp-content/uploads/2025/02/Elegant-kids-bedroom-by-one-of-Decorillas-top-New-York-interior-designers-Molly-I-1024x683.jpg",
+      "bathroom": "https://i.pinimg.com/236x/55/fd/4d/55fd4d81a6b2ac040530f85118760eef.jpg",
+      "garage": "https://coachhousegarages.com/wp-content/uploads/2024/08/garage-to-add-resale-value-to-home.jpg",
+      "pool": "https://i.etsystatic.com/37732197/r/il/e435e3/4693725857/il_fullxfull.4693725857_e0kh.jpg"
+    }
+  },
+  {
+    "id": 8,
+    "image": "https://images.adsttc.com/media/images/66f6/0501/2684/7b25/6132/fe3e/medium_jpg/taiyo-service-apartment-ho-khue-architects_1.jpg",
+    "type": "Apartment",
+    "description": "Compact apartment near metro station.",
+    "street": "222 Birch Ave",
+    "beds": 1,
+    "baths": 1,
+    "garage": 2,
+    "swimmingPool": 1,
+    "owner": "Laura Taylor",
+    "rent": 1000,
+    "city": "Seattle",
+    "featurePhotos": {
+      "bedroom": "https://www.decorilla.com/online-decorating/wp-content/uploads/2019/07/Eclectic-bedroom-interior-design-by-Decorilla-1024x683.jpg",
+      "bathroom": "https://i.pinimg.com/originals/61/6f/3e/616f3efd120c44e12a644464e5cafa3b.jpg",
+      "garage": "https://www.berkshiregardenbuildings.co.uk/wp-content/uploads/2017/03/LidgetCompton-Apex-Concrete-Garage-by-LidgetCompton.jpg",
+      "pool": "https://www.rent.com/blog/wp-content/uploads/2023/02/NVL-broadstone.jpg"
+    }
+  },
+  {
+    "id": 9,
+    "image": "https://media.architecturaldigest.com/photos/6554f858527022b540b4b657/16:9/w_2560%2Cc_limit/GettyImages-1313325675.jpg",
+    "type": "Townhouse",
+    "description": "Townhouse with small garden.",
+    "street": "333 Walnut St",
+    "beds": 3,
+    "baths": 2,
+    "garage": 1,
+    "swimmingPool": 1,
+    "owner": "Daniel Anderson",
+    "rent": 2000,
+    "city": "Denver",
+    "featurePhotos": {
+      "bedroom": "https://www.decorilla.com/online-decorating/wp-content/uploads/2024/03/Bold-and-colorful-primary-bedroom-by-Decorilla-1024x683.jpg",
+      "bathroom": "https://i.pinimg.com/474x/8f/7d/24/8f7d24620345924de21c6a2aba43e83c.jpg",
+      "garage": "https://www.berkshiregardenbuildings.co.uk/wp-content/uploads/2017/03/LidgetCompton-Pent-Concrete-Garage-PVCu-Brick-Posts.jpg",
+      "pool": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ87Hqi4MGzDqlXngyrV7pdl2wfdSaXbQxPHA&s"
+    }
+  },
+  {
+    "id": 10,
+    "image": "https://www.amaviacollection.com/wp-content/uploads/2022/05/Villa-Gaia-1-scaled.jpeg",
+    "type": "Villa",
+    "description": "Luxury villa with ocean view.",
+    "street": "444 Palm St",
+    "beds": 5,
+    "baths": 4,
+    "garage": 2,
+    "swimmingPool": 1,
+    "owner": "Olivia Thomas",
+    "rent": 4800,
+    "city": "San Diego",
+    "featurePhotos": {
+      "bedroom": "https://www.tlcinteriors.com.au/wp-content/uploads/2019/07/bedroom-with-black-panel-wallpaper-black-feature-wall-bohemian-style.jpg",
+      "bathroom": "https://i.pinimg.com/736x/7f/5d/7e/7f5d7e5452dec9bffaded976024627df.jpg",
+      "garage": "https://www.garagepride.co.uk/media/wysiwyg/Web_Images-26.jpg",
+      "pool": "https://s3.amazonaws.com/clients.casasmanuel.listingphotos/medium_48004_fabulous_3_bed_3_bath_villa_with_private_pool_070323161752_img_7770.jpg"
+    }
+  },
+
+  {
+    "id": 11,
+    "image": "https://www.maramani.com/cdn/shop/articles/ID_24402-1.jpg?v=1700459989&width=1500",
+    "type": "House",
+    "description": "Charming house near park.",
+    "street": "555 Spruce Rd",
+    "beds": 3,
+    "baths": 2,
+    "garage": 1,
+    "swimmingPool": 1,
+    "owner": "William Moore",
+    "rent": 1700,
+    "city": "Austin",
+    "featurePhotos": {
+      "bedroom": "https://coralhomes.com.au/wp-content/uploads/2020/06/Bedroom-style5.jpg",
+      "bathroom": "https://www.beaumont-tiles.com.au/media/wysiwyg/Modern_Bathroom_Ideas_We_Know_Will_Inspire_You_To_Create_LARGE.jpg",
+      "garage": "https://images.squarespace-cdn.com/content/v1/635787fac2b4f82048ba3e5c/7d51c175-2467-4a74-ae17-5d23fcdf963d/stockman-double-garage.jpg",
+      "pool": "https://www.haydenoutdoors.com/wp-content/uploads/2024/08/IMG_0606-1200x900.jpg"
+    }
+  },
+
+  {
+    "id": 12,
+    "image": "https://www.zillowstatic.com/bedrock/app/uploads/sites/47/2025/09/how-to-rent-an-apartment.jpg",
+    "type": "Apartment",
+    "description": "Apartment with balcony and city view.",
+    "street": "666 Willow St",
+    "beds": 2,
+    "baths": 1,
+    "garage": 0,
+    "swimmingPool": 1,
+    "owner": "Sophia Jackson",
+    "rent": 1300,
+    "city": "Boston",
+    "featurePhotos": {
+      "bedroom": "https://stylesourcebook.com.au/_ipx/w_1500,f_webp,q_80/https://stylesourcebook-images.s3-ap-southeast-2.amazonaws.com/media/Hauus_Main-1670302582.jpg",
+      "bathroom": "https://magiagranite.com/uploads/6a1daa78-3ec8-4408-94d6-dd6d1de13b07.jpg",
+      "garage": "https://m.media-amazon.com/images/I/81F5khC+9rL._AC_UF894,1000_QL80_.jpg",
+      "pool": "https://ar.rdcpix.com/8ad550103da769283a84266e8ad4be68c-f3100747721od-w480_h480_q80.jpg"
+    }
+  },
+
+  {
+    "id": 13,
+    "image": "https://assets.site-static.com/userFiles/2959/image/Blog/Professional_Advice/Row_House_vs_Townhouse.jpg",
+    "type": "Townhouse",
+    "description": "Spacious townhouse with modern kitchen.",
+    "street": "777 Chestnut Ave",
+    "beds": 4,
+    "baths": 3,
+    "garage": 2,
+    "swimmingPool": 1,
+    "owner": "James White",
+    "rent": 2400,
+    "city": "Philadelphia",
+    "featurePhotos": {
+      "bedroom": "https://stylebyemilyhenderson.com/wp-content/uploads/2022/10/Emily-Henderson_How-to-Make-a-Bed_Opener_Updated-2022.jpg",
+      "bathroom": "https://www.realsimple.com/thmb/THIXCHo_Jn9ZD133OpsKuloAKJ8=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/PoolBathVanity1-f5374a2caad04fb6b8a9d9afecce0e3f.jpg",
+      "garage": "https://www.thespruce.com/thmb/nAtVGOLdbfJ4_guzNBiR0eYz_Bg=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Snapinsta.app_347623028_548055114167021_6996006396423841680_n_1080-f1cfd901896e4e2fa7c0a45ab6f542e6.jpg",
+      "pool": "https://galaxyhomerecreation.com/wp-content/uploads/2022/12/galaxy-inground-pool-banner-2.jpg"
+    }
+  },
+
+  {
+    "id": 14,
+    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-18783099/original/c68969bf-4c68-4685-9502-583553b18ee7.jpeg?im_w=720",
+    "type": "Villa",
+    "description": "Seaside villa with private pool.",
+    "street": "888 Seaside Blvd",
+    "beds": 6,
+    "baths": 5,
+    "garage": 3,
+    "swimmingPool": 1,
+    "owner": "Mia Harris",
+    "rent": 5200,
+    "city": "Los Angeles",
+    "featurePhotos": {
+      "bedroom": "https://static1.squarespace.com/static/52efdac1e4b07964224912f6/t/58ac786f197aeab50dee7fd3/1487698037464/Old+Brand+New+%E2%80%A2+3+Ways+to+Style+Your+Pillows+on+a+King+Size+Bed?format=750w",
+      "bathroom": "https://cuisinesrochon.com/wp-content/uploads/2024/09/6.-Couleurs-claires-petite-salle-de-bain-2.jpg",
+      "garage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiwRqMAC0IpgpzrixvmARXFZSHwfTtNU0gpA&s",
+      "pool": "https://media.vrbo.com/lodging/111000000/110560000/110552700/110552626/7be39841.jpg?impolicy=resizecrop&rw=575&rh=575&ra=fill"
+    }
+  },
+
+  {
+    "id": 15,
+    "image": "https://www.bhg.com/thmb/FcKK-L23QiqiDVjrjLgfa1uFZU8=/4000x0/filters:no_upscale():strip_icc()/101495134_preview-b192d3b7d4b04188a014754b9ffa6f79.jpg",
+    "type": "House",
+    "description": "Family house near schools.",
+    "street": "999 Oak St",
+    "beds": 3,
+    "baths": 2,
+    "garage": 1,
+    "swimmingPool": 1,
+    "owner": "Benjamin Martin",
+    "rent": 1650,
+    "city": "Dallas",
+    "featurePhotos": {
+      "bedroom": "https://www.decorilla.com/online-decorating/wp-content/uploads/2024/11/A-cozy-modern-vintage-bedroom-design-with-layered-textures-and-accent-lighting-by-Decorilla-1024x1024.jpeg",
+      "bathroom": "https://cdn.mos.cms.futurecdn.net/eTNXfWeRPLZoExkygDaRDL.jpg",
+      "garage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyxIlGLoalVeJTxn3ElDfypH4iXtuZxSawnw&s",
+      "pool": "https://img2.storyblok.com/f/76838/800x600/e30e34db1f/xwhnjeoroom96yyhy3oq.jpg"
+    }
+  },
+
+  {
+    "id": 16,
+    "image": "https://jbartlett.org/wp-content/uploads/shutterstock_156818384-1030x684.jpg",
+    "type": "Apartment",
+    "description": "Modern studio apartment.",
+    "street": "101 Elm St",
+    "beds": 1,
+    "baths": 1,
+    "garage": 1,
+    "swimmingPool": 1,
+    "owner": "Chloe Lee",
+    "rent": 1100,
+    "city": "San Jose",
+    "featurePhotos": {
+      "bedroom": "https://www.povison.com/blog/wp-content/uploads/2025/09/mid-century-modern-bedroom-design-playful-pops-of-color-1024x683.webp",
+      "bathroom": "https://wellcraftkitchens.com/wp-content/uploads/2025/04/b67e299b5056aed7670acd30a9705df8.jpg",
+      "garage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZK7PwjRLfHyCRDhKGnp2Sc8uvpY1X145Bqw&s",
+      "pool": "https://images1.apartments.com/i2/Ld2PdusWipoW3XoKzuuMcqYSh120nDDBNkHEtc2LKkY/117/maa-katy-trail-dallas-tx-building-photo.jpg?p=1"
+    }
+  },
+
+  {
+    "id": 17,
+    "image": "https://assets.site-static.com/userFiles/2959/image/Blog/Professional_Advice/Benefits_of_Townhomes.jpg",
+    "type": "Townhouse",
+    "description": "Townhouse with rooftop terrace.",
+    "street": "202 Maple Ave",
+    "beds": 4,
+    "baths": 3,
+    "garage": 2,
+    "swimmingPool": 1,
+    "owner": "Alexander King",
+    "rent": 2500,
+    "city": "Orlando",
+    "featurePhotos": {
+      "bedroom": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR934R0BFojHSdo0waffKuBG9WhnAkyMBTwUQ&s",
+      "bathroom": "https://europeangranitedesign.com/wp-content/uploads/2025/03/grey-modern-small-bathroom-designs-19.jpg.webp",
+      "garage": "https://palmako.co.uk/cdn/shop/files/1_Palmako_garage_Roger_28.4_m2_with_wooden_gate_NATURAL_wb.jpg?v=1753948674&width=460",
+      "pool": "https://leisurepoolsusa.com/wp-content/uploads/2022/05/best-type-of-swimming-pool-for-my-home.webp"
+    }
+  },
+
+  {
+    "id": 18,
+    "image": "https://res.cloudinary.com/dw4e01qx8/f_auto,q_auto/images/ow9ro9invlimrgexsozo",
+    "type": "Villa",
+    "description": "Private villa with garden.",
+    "street": "303 Palm Drive",
+    "beds": 5,
+    "baths": 4,
+    "garage": 2,
+    "swimmingPool": 1,
+    "owner": "Ava Scott",
+    "rent": 4700,
+    "city": "Miami",
+    "featurePhotos": {
+      "bedroom": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjXBQ4rCva4kC9CGD3O5COYcoLajHL1udE67SbdCn9jM8RibR8A64NBX92J1HG6yu2XM-Yw0x6Mfq3OTTta6J_F2EULsmaT8GCgOUq7AEW3ej3Df9tzgpmD6Fjj9Gsoau2p7PENmi8s5Hml/s2048/DSC09337.jpg",
+      "bathroom": "https://bendmagazine.com/wp-content/uploads/2022/04/light-turquoise-spa-like-bathroom-Analicia-Herrmann.jpg",
+      "garage": "https://summerhouse24.co.uk/wp-content/uploads/2021/10/Wooden-Garage-with-Storage-Room-Model-Q-70mm-6-x-65m.jpg",
+      "pool": "https://media.vrbo.com/lodging/91000000/90920000/90910800/90910790/72de242e.jpg?impolicy=resizecrop&rw=575&rh=575&ra=fill"
+    }
+  },
+
+  {
+    "id": 19,
+    "image": "https://i.pinimg.com/736x/79/48/b4/7948b4a25d9a7110c202329eb10cc210.jpg",
+    "type": "House",
+    "description": "Quiet house with backyard.",
+    "street": "404 Cedar St",
+    "beds": 3,
+    "baths": 2,
+    "garage": 1,
+    "swimmingPool": 1,
+    "owner": "Ethan Walker",
+    "rent": 1750,
+    "city": "Atlanta",
+    "featurePhotos": {
+      "bedroom": "https://buildingandinteriors.com/wp-content/uploads/2023/11/cropped-teal-blue-modern-bedroom-arched-ceiling-AFtVEuUBaRx96AePnyXKyD-e517c5c563294a129a5f56fd3510b485.jpg",
+      "bathroom": "https://emaxgds5nw8.exactdn.com/app/uploads/2024/10/Bacon-Brighton-Modern-Bathroom-Blue-Tiles-Natural-Stone-Free-Standing-Bath-0005.jpg?strip=all&lossy=1&ssl=1",
+      "garage": "https://coachhousegarages.com/wp-content/uploads/2024/08/garage-to-add-resale-value-to-home.jpg",
+      "pool": "https://i.etsystatic.com/37732197/r/il/6a194c/6660086764/il_fullxfull.6660086764_ejzy.jpg"
+    }
+  },
+
+  {
+    "id": 20,
+    "image": "https://karnakrealestatedevelopments.com/wp-content/uploads/2024/11/%D8%B4%D9%82%D8%A9.jpg",
+    "type": "Apartment",
+    "description": "Apartment near university.",
+    "street": "505 Pine St",
+    "beds": 2,
+    "baths": 1,
+    "garage": 2,
+    "swimmingPool": 1,
+    "owner": "Isabella Young",
+    "rent": 1250,
+    "city": "Austin",
+    "featurePhotos": {
+      "bedroom": "https://i.pinimg.com/originals/50/b3/59/50b35925e6f143ea839e218d3275dd9e.jpg",
+      "bathroom": "https://www.bellabathrooms.co.uk/blog/wp-content/uploads/2015/06/iStock-601118806-1.jpg",
+      "garage": "https://www.garageliving.com/hubfs/Imported_Blog_Media/organized-garage-interior-gl070815.jpg",
+      "pool": "https://www.azurliving.com/assets/files/costa-del-sol/estepona-ch1/campanario_05.jpg"
+    }
+  },
+
+  {
+    "id": 21,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjU0N3tOA3RmzQP3cJXHxfMnf4-61I1D7lT8C_6umhV7nuRu4lJSmP1ebU1ulGMtkxMKY&usqp=CAU",
+    "type": "Townhouse",
+    "description": "Townhouse in residential area.",
+    "street": "606 Walnut St",
+    "beds": 4,
+    "baths": 3,
+    "garage": 2,
+    "swimmingPool": 1,
+    "owner": "Logan Allen",
+    "rent": 2300,
+    "city": "Charlotte",
+    "featurePhotos": {
+      "bedroom": "https://i.pinimg.com/564x/21/2d/96/212d96b6093fd9cce434df794700cfb6.jpg",
+      "bathroom": "https://thelondonbathco.co.uk/wp-content/uploads/2021/07/iStock-1285717693-1920x1280.jpg",
+      "garage": "https://assets.architecturaldesigns.com/cdn-cgi/image/width=3840,quality=75,format=auto,slow-connection-quality=50/plan_assets/62636/original/62636DJ_photo_001_1696529383.jpg",
+      "pool": "https://plungepools.com/wp-content/uploads/2023/11/pool-care-101-1024x536.jpg"
+    }
+  },
+
+  {
+    "id": 22,
+    "image": "https://elegantmexico-staging.s3.us-east-2.amazonaws.com/2021/08/Image-095_v2-scaled.jpg",
+    "type": "Villa",
+    "description": "Luxury villa with large pool.",
+    "street": "707 Ocean Blvd",
+    "beds": 6,
+    "baths": 5,
+    "garage": 3,
+    "swimmingPool": 1,
+    "owner": "Ella Wright",
+    "rent": 5500,
+    "city": "Los Angeles",
+    "featurePhotos": {
+      "bedroom": "https://i.pinimg.com/736x/62/ed/7b/62ed7b6a22e490b0ff6271aa3f85699e.jpg",
+      "bathroom": "https://images.victorianplumbing.co.uk/products/harmonia-modern-bathroom-suite/mainimages/hbs01th_l.jpg?origin=hbs01th_l.jpg&w=675",
+      "garage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCaDWdBirgHv1iky5RijFE9E5uWGnhBaMeOdtbPSWDUa2ZlOCKgqp5YpMpXAHOVPBHM9w&usqp=CAU",
+      "pool": "https://q-xx.bstatic.com/xdata/images/hotel/max500/425096406.jpg?k=af63d25b7b6ad08c8fc1e3f67f9d2b63300612cdf5507cae4fcd094a67e8c413&o="
+    }
+  },
+
+  {
+    "id": 23,
+    "image": "https://medias.renoassistance.ca/image/upload/ar_4:3,c_crop/v1730239142/renoassistance/residential/articles/2023-12/styles-de-maison/Modern-house-with-pool.jpg",
+    "type": "House",
+    "description": "Modern house in quiet suburb.",
+    "street": "808 Birch Rd",
+    "beds": 3,
+    "baths": 2,
+    "garage": 1,
+    "swimmingPool": 1,
+    "owner": "Liam Hill",
+    "rent": 1600,
+    "city": "Denver",
+    "featurePhotos": {
+      "bedroom": "https://st.hzcdn.com/simgs/7c8118ce0c646109_3-8634/home-design.jpg",
+      "bathroom": "https://www.epicsurface.com/storage/2024/09/en-5-things-to-change-to-make-your-bathroom-modern_66ed5497b7d1d.jpeg",
+      "garage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWTCbZmXJ8CbK0WaX-d37K23vuUjbSymCx3w&s",
+      "pool": "https://i.etsystatic.com/37732197/r/il/df700e/4558512234/il_570xN.4558512234_3xwm.jpg"
+    }
+  },
+
+  {
+    "id": 24,
+    "image": "https://images.airtasker.com/v7/https://airtasker-seo-assets-prod.s3.amazonaws.com/en_AU/1752455339405-multi-story-apartment.jpg",
+    "type": "Apartment",
+    "description": "Apartment with balcony.",
+    "street": "909 Chestnut Ave",
+    "beds": 2,
+    "baths": 1,
+    "garage": 2,
+    "swimmingPool": 1,
+    "owner": "Avery Green",
+    "rent": 1350,
+    "city": "Seattle",
+    "featurePhotos": {
+      "bedroom": "https://i.pinimg.com/736x/0a/d9/51/0ad951f4c92198b192f9afd5d8fee59f.jpg",
+      "bathroom": "https://getcanopy.co/cdn/shop/articles/pexels-christa-grover-977018-1910472_a6eacbcd-2d05-4163-aea7-af448d9d7a95.jpg?v=1732249806",
+      "garage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzWFFGjKYlwiZVciL-YJfb84b3oGAduhTiXQ&s",
+      "pool": "https://media-feed.resales-online.com/live/ShowFeedImage.asp?SecId=amra6tggnszrpmd&Id=P1&ImgId=X1016543&z=1741974336"
+    }
+  }
+]
